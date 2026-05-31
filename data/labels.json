@@ -1,0 +1,232 @@
+[
+  {
+    "label": "1-я/2-я линия поддержки 1С",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "1С7.7",
+    "train": 124,
+    "valid": 1
+  },
+  {
+    "label": "1С: Документооборот",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "3-я линия поддержки 1С",
+    "train": 800,
+    "valid": 26
+  },
+  {
+    "label": "Deductor",
+    "train": 140,
+    "valid": 1
+  },
+  {
+    "label": "OLAP-кубы",
+    "train": 64,
+    "valid": 1
+  },
+  {
+    "label": "RPAS",
+    "train": 10,
+    "valid": 1
+  },
+  {
+    "label": "Sharepoint(портал)",
+    "train": 49,
+    "valid": 1
+  },
+  {
+    "label": "adm.Brazil SC",
+    "train": 28,
+    "valid": 1
+  },
+  {
+    "label": "adm.Brazil SP",
+    "train": 83,
+    "valid": 1
+  },
+  {
+    "label": "АХ",
+    "train": 225,
+    "valid": 1
+  },
+  {
+    "label": "АХО МФ",
+    "train": 10,
+    "valid": 1
+  },
+  {
+    "label": "АХО Новосибирск",
+    "train": 7,
+    "valid": 1
+  },
+  {
+    "label": "АХО РЦВ",
+    "train": 23,
+    "valid": 1
+  },
+  {
+    "label": "АХО Ростов",
+    "train": 4,
+    "valid": 1
+  },
+  {
+    "label": "АХО С.Петербург",
+    "train": 5,
+    "valid": 1
+  },
+  {
+    "label": "АХО Самара",
+    "train": 7,
+    "valid": 1
+  },
+  {
+    "label": "АХО ЦО",
+    "train": 329,
+    "valid": 1
+  },
+  {
+    "label": "АвтоИнциденты ERP",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "АвтоИнциденты WMS",
+    "train": 627,
+    "valid": 1
+  },
+  {
+    "label": "Администрирование ЭДО",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "Внешние сайты",
+    "train": 314,
+    "valid": 1
+  },
+  {
+    "label": "ГТП",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "ДОК",
+    "train": 690,
+    "valid": 1
+  },
+  {
+    "label": "ДОР",
+    "train": 144,
+    "valid": 1
+  },
+  {
+    "label": "Дельта BI",
+    "train": 3,
+    "valid": 1
+  },
+  {
+    "label": "Кураторы адм.РФ",
+    "train": 45,
+    "valid": 1
+  },
+  {
+    "label": "Маркетплейсы",
+    "train": 65,
+    "valid": 1
+  },
+  {
+    "label": "Мягкий рестарт 1С",
+    "train": 22,
+    "valid": 1
+  },
+  {
+    "label": "ОСА",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "ОСА МФ",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "адм.Алматы",
+    "train": 38,
+    "valid": 1
+  },
+  {
+    "label": "адм.Беларусь",
+    "train": 27,
+    "valid": 1
+  },
+  {
+    "label": "адм.Екб.Ф",
+    "train": 300,
+    "valid": 1
+  },
+  {
+    "label": "адм.Караганда",
+    "train": 35,
+    "valid": 1
+  },
+  {
+    "label": "адм.Крс.Ф",
+    "train": 173,
+    "valid": 1
+  },
+  {
+    "label": "адм.Ннов.Ф",
+    "train": 185,
+    "valid": 1
+  },
+  {
+    "label": "адм.Нск.Ф",
+    "train": 283,
+    "valid": 1
+  },
+  {
+    "label": "адм.Рос.Ф",
+    "train": 209,
+    "valid": 1
+  },
+  {
+    "label": "адм.СФ",
+    "train": 470,
+    "valid": 1
+  },
+  {
+    "label": "адм.Спб.Ф",
+    "train": 320,
+    "valid": 1
+  },
+  {
+    "label": "адм.Узбекистан",
+    "train": 52,
+    "valid": 1
+  },
+  {
+    "label": "адм.ХФ",
+    "train": 194,
+    "valid": 1
+  },
+  {
+    "label": "инженеры РЦВ",
+    "train": 800,
+    "valid": 89
+  },
+  {
+    "label": "рабочая группа Б24",
+    "train": 548,
+    "valid": 1
+  },
+  {
+    "label": "техподдержка Лебедянь",
+    "train": 800,
+    "valid": 89
+  }
+]

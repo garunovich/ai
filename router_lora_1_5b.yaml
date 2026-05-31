@@ -1,0 +1,25 @@
+model: "Qwen/Qwen2.5-1.5B-Instruct"
+train: true
+fine_tune_type: lora
+data: "./data"
+seed: 42
+
+num_layers: 16
+batch_size: 1
+iters: 14000
+learning_rate: 2e-5
+max_seq_length: 512
+grad_checkpoint: true
+
+val_batches: 100
+steps_per_report: 50
+steps_per_eval: 500
+save_every: 1000
+
+adapter_path: "router_adapters_1_5b"
+test: false
+
+lora_parameters:
+  rank: 8
+  scale: 20.0
+  dropout: 0.05

@@ -1,0 +1,19 @@
+{
+  "source": "tickets.csv",
+  "total_csv_rows": 36408,
+  "skipped_empty_rows": 2252,
+  "min_class_samples": 3,
+  "max_train_per_class": 800,
+  "valid_ratio": 0.1,
+  "classes_total": 47,
+  "classes_used": 46,
+  "classes_skipped_rare": 1,
+  "train_samples": 13852,
+  "valid_samples": 863,
+  "rare_labels": [
+    {
+      "label": "АХО Хабаровск",
+      "count": 1
+    }
+  ]
+}
